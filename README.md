@@ -1,4 +1,4 @@
-# Order Management API
+# Order Management System
 
 RESTful API untuk mengelola pesanan (order) yang dibangun menggunakan **ASP.NET Core, C#, Entity Framework Core, dan PostgreSQL**.
 
